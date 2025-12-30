@@ -1,0 +1,7 @@
+{
+  "name": "Serene Path Psychotherapy",
+  "description": "A minimal, calm, and trust-building website for a solo psychotherapy practice designed to support emotionally cautious visitors.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
